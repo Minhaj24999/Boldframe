@@ -1,0 +1,18 @@
+{
+  "storeName": "BoldFrame",
+  "tagline": "True Fit for Every Frame",
+  "taglineBn": "আরামেই আত্মবিশ্বাস",
+  "hotline": "+8801936743699",
+  "whatsapp": "+8801936743699",
+  "email": "triplem.999r@gmail.com",
+  "address": "Adabor, Dhaka-1207, Bangladesh",
+  "addressBn": "আদাবর, ঢাকা ১২০৭, বাংলাদেশ",
+  "bkashNumber": "01936743699",
+  "nagadNumber": "01936743699",
+  "deliveryFees": {
+    "inside_dhaka": 80,
+    "sub_dhaka": 100,
+    "outside_dhaka": 130
+  },
+  "freeShippingEnabled": false
+}

@@ -1,0 +1,88 @@
+{
+  "categories": [
+    {
+      "value": "mens",
+      "labelEn": "Men's Plus",
+      "labelBn": "পুরুষদের কালেকশন"
+    },
+    {
+      "value": "womens",
+      "labelEn": "Women's Plus",
+      "labelBn": "মেয়েদের কালেকশন"
+    }
+  ],
+  "subCategories": [
+    {
+      "value": "katua",
+      "labelEn": "Katua",
+      "labelBn": "কতুয়া",
+      "category": "mens"
+    },
+    {
+      "value": "panjabi",
+      "labelEn": "Panjabi",
+      "labelBn": "পাঞ্জাবি",
+      "category": "mens"
+    },
+    {
+      "value": "tshirt",
+      "labelEn": "T-Shirt",
+      "labelBn": "টি-শার্ট",
+      "category": "mens"
+    },
+    {
+      "value": "polo",
+      "labelEn": "Polo Shirt",
+      "labelBn": "পোলো শার্ট",
+      "category": "mens"
+    },
+    {
+      "value": "shirts",
+      "labelEn": "Casual Shirt",
+      "labelBn": "ক্যাজুয়াল শার্ট",
+      "category": "mens"
+    },
+    {
+      "value": "hoodie",
+      "labelEn": "Hoodie",
+      "labelBn": "হুডি",
+      "category": "mens"
+    },
+    {
+      "value": "pants",
+      "labelEn": "Pants / Jeans / Cargo",
+      "labelBn": "প্যান্ট ও জিন্স",
+      "category": "mens"
+    },
+    {
+      "value": "pajamas",
+      "labelEn": "Pajamas",
+      "labelBn": "পায়জামা",
+      "category": "mens"
+    },
+    {
+      "value": "kurti",
+      "labelEn": "Kurti",
+      "labelBn": "কুর্তি",
+      "category": "womens"
+    },
+    {
+      "value": "kaftan",
+      "labelEn": "Kaftan",
+      "labelBn": "কাফতান",
+      "category": "womens"
+    }
+  ],
+  "seasons": [
+    {
+      "value": "summer",
+      "labelEn": "Summer",
+      "labelBn": "সামার"
+    },
+    {
+      "value": "winter",
+      "labelEn": "Winter",
+      "labelBn": "উইন্টার"
+    }
+  ]
+}

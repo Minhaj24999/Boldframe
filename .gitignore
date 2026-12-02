@@ -1,0 +1,36 @@
+# Environment & Secrets
+.env
+.env.*
+*.env
+!.env.example
+*secret*
+*secrets*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+credentials.*
+*.token
+local.settings.json
+auth.json
+
+# Dependencies & Build Outputs
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+
+# Platform & Tooling Caches
+.wrangler/
+.vercel/
+.netlify/
+
+# Temporary Test & Verification Artifacts
+scripts/*.png
+scripts/*.jpg
+*.log
+.DS_Store
+Thumbs.db

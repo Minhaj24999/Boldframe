@@ -1,0 +1,41 @@
+[
+  {
+    "id": "BF-ORD-1001",
+    "createdAt": "2026-11-20T10:15:00.000Z",
+    "customerName": "Tanvir Ahmed",
+    "phone": "01712345678",
+    "district": "Dhaka",
+    "districtBn": "ঢাকা",
+    "zone": "inside_dhaka",
+    "fullAddress": "House 14, Road 5, Block C, Dhanmondi, Dhaka",
+    "customer": {
+      "name": "Tanvir Ahmed",
+      "phone": "01712345678",
+      "district": "Dhaka",
+      "address": "House 14, Road 5, Block C, Dhanmondi, Dhaka",
+      "heightNote": "5'10\""
+    },
+    "items": [
+      {
+        "productId": "bf-katua-01",
+        "sku": "BF-KT-101",
+        "title": "Royal Navy Blue Full Sleeve Katua",
+        "titleBn": "রয়্যাল নেভি ব্লু ফুল স্লিভ কাটুয়া",
+        "size": "6XL",
+        "quantity": 1,
+        "price": 1250
+      }
+    ],
+    "subtotal": 1250,
+    "deliveryFee": 80,
+    "total": 1330,
+    "totalAmount": 1330,
+    "paymentMethod": "COD",
+    "trxId": "",
+    "senderPhone": "",
+    "status": "Confirmed",
+    "isGift": false,
+    "giftMessage": "",
+    "customHeight": "5'10\""
+  }
+]

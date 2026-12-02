@@ -1,0 +1,11 @@
+{
+  "name": "boldframe-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Opaque-box 4-tier E2E test suite for BoldFrame (R1-R4)",
+  "scripts": {
+    "test": "node runner.js",
+    "test:tier5": "node runner.js --tier=5",
+    "self-check": "node runner.js --self-check"
+  }
+}

@@ -1,0 +1,537 @@
+[
+  {
+    "id": "chart-katua",
+    "garmentType": "katua",
+    "nameEn": "Katua & Panjabi (3XL–14XL)",
+    "nameBn": "কতুয়া ও পাঞ্জাবি (৩XL–১৪XL)",
+    "unit": "inches",
+    "noteEn": "All measurements in inches (±0.5\" tolerance)",
+    "noteBn": "সকল মাপ ইঞ্চিতে প্রদত্ত (±০.৫\" পর্যন্ত স্বাভাবিক পার্থক্য হতে পারে)",
+    "order": 0,
+    "columns": [
+      {
+        "key": "size",
+        "labelEn": "Size",
+        "labelBn": "সাইজ"
+      },
+      {
+        "key": "chest",
+        "labelEn": "Chest",
+        "labelBn": "বুক (Chest)"
+      },
+      {
+        "key": "hip",
+        "labelEn": "Hip",
+        "labelBn": "হিপ (Hip)"
+      },
+      {
+        "key": "length",
+        "labelEn": "Length",
+        "labelBn": "লম্বা (Length)"
+      },
+      {
+        "key": "shoulder",
+        "labelEn": "Shoulder",
+        "labelBn": "শোল্ডার"
+      },
+      {
+        "key": "collar",
+        "labelEn": "Collar",
+        "labelBn": "কলার"
+      },
+      {
+        "key": "sleeve",
+        "labelEn": "Sleeve",
+        "labelBn": "হাতা"
+      },
+      {
+        "key": "cup",
+        "labelEn": "Cup",
+        "labelBn": "কাপ"
+      }
+    ],
+    "rows": [
+      {
+        "size": "3XL",
+        "chest": "50",
+        "hip": "50",
+        "length": "31",
+        "shoulder": "19",
+        "collar": "17.5",
+        "sleeve": "26.5",
+        "cup": "10.5"
+      },
+      {
+        "size": "4XL",
+        "chest": "52",
+        "hip": "52",
+        "length": "31",
+        "shoulder": "19.5",
+        "collar": "18",
+        "sleeve": "26.5",
+        "cup": "10.5"
+      },
+      {
+        "size": "5XL",
+        "chest": "54",
+        "hip": "55",
+        "length": "32",
+        "shoulder": "20",
+        "collar": "18.5",
+        "sleeve": "27",
+        "cup": "11"
+      },
+      {
+        "size": "6XL",
+        "chest": "56",
+        "hip": "57",
+        "length": "32",
+        "shoulder": "20.5",
+        "collar": "19",
+        "sleeve": "27",
+        "cup": "11"
+      },
+      {
+        "size": "7XL",
+        "chest": "58",
+        "hip": "59",
+        "length": "32.5",
+        "shoulder": "21",
+        "collar": "19.5",
+        "sleeve": "27",
+        "cup": "11.5"
+      },
+      {
+        "size": "8XL",
+        "chest": "60",
+        "hip": "61",
+        "length": "32.5",
+        "shoulder": "21",
+        "collar": "20",
+        "sleeve": "27",
+        "cup": "11.5"
+      },
+      {
+        "size": "9XL",
+        "chest": "62",
+        "hip": "63",
+        "length": "33",
+        "shoulder": "21.5",
+        "collar": "20.5",
+        "sleeve": "27",
+        "cup": "12"
+      },
+      {
+        "size": "10XL",
+        "chest": "64",
+        "hip": "65",
+        "length": "33",
+        "shoulder": "22",
+        "collar": "21",
+        "sleeve": "27",
+        "cup": "12"
+      },
+      {
+        "size": "11XL",
+        "chest": "66",
+        "hip": "67",
+        "length": "33.5",
+        "shoulder": "22.5",
+        "collar": "21.5",
+        "sleeve": "27.5",
+        "cup": "12.5"
+      },
+      {
+        "size": "12XL",
+        "chest": "68",
+        "hip": "69",
+        "length": "34",
+        "shoulder": "23",
+        "collar": "22",
+        "sleeve": "27.5",
+        "cup": "12.5"
+      },
+      {
+        "size": "13XL",
+        "chest": "70",
+        "hip": "71",
+        "length": "34",
+        "shoulder": "23.5",
+        "collar": "22.5",
+        "sleeve": "28",
+        "cup": "13"
+      },
+      {
+        "size": "14XL",
+        "chest": "72",
+        "hip": "73",
+        "length": "34.5",
+        "shoulder": "24",
+        "collar": "23",
+        "sleeve": "28",
+        "cup": "13"
+      }
+    ]
+  },
+  {
+    "id": "chart-jeans",
+    "garmentType": "jeans",
+    "nameEn": "Jeans & Chinos (Waist 44–66)",
+    "nameBn": "জিন্স ও চিনোস (কোমর ৪৪–৬৬)",
+    "unit": "inches",
+    "noteEn": "All measurements in inches (±0.5\" tolerance)",
+    "noteBn": "সকল মাপ ইঞ্চিতে প্রদত্ত (±০.৫\" পর্যন্ত স্বাভাবিক পার্থক্য হতে পারে)",
+    "order": 1,
+    "columns": [
+      {
+        "key": "size",
+        "labelEn": "Waist Size",
+        "labelBn": "কোমর সাইজ"
+      },
+      {
+        "key": "waist",
+        "labelEn": "Waist",
+        "labelBn": "কোমর (Waist)"
+      },
+      {
+        "key": "hip",
+        "labelEn": "Hip",
+        "labelBn": "হিপ (Hip)"
+      },
+      {
+        "key": "length",
+        "labelEn": "Length",
+        "labelBn": "লম্বা (Length)"
+      },
+      {
+        "key": "high",
+        "labelEn": "High / Rise",
+        "labelBn": "হাই (High)"
+      },
+      {
+        "key": "legOpen",
+        "labelEn": "Leg Open",
+        "labelBn": "পায়ের মোহরী"
+      },
+      {
+        "key": "thigh",
+        "labelEn": "Thigh",
+        "labelBn": "থাই (Thigh)"
+      }
+    ],
+    "rows": [
+      {
+        "size": "44",
+        "waist": "44",
+        "hip": "48",
+        "length": "39.5",
+        "high": "29",
+        "legOpen": "14",
+        "thigh": "27"
+      },
+      {
+        "size": "46",
+        "waist": "46",
+        "hip": "50",
+        "length": "40",
+        "high": "31",
+        "legOpen": "16",
+        "thigh": "27"
+      },
+      {
+        "size": "48",
+        "waist": "48",
+        "hip": "52",
+        "length": "40.5",
+        "high": "31",
+        "legOpen": "16",
+        "thigh": "29"
+      },
+      {
+        "size": "50",
+        "waist": "50",
+        "hip": "54",
+        "length": "40.5",
+        "high": "32",
+        "legOpen": "16",
+        "thigh": "30"
+      },
+      {
+        "size": "52",
+        "waist": "52",
+        "hip": "57",
+        "length": "41",
+        "high": "33",
+        "legOpen": "17",
+        "thigh": "31"
+      },
+      {
+        "size": "54",
+        "waist": "54",
+        "hip": "58",
+        "length": "42.5",
+        "high": "35",
+        "legOpen": "17",
+        "thigh": "32"
+      },
+      {
+        "size": "56",
+        "waist": "56",
+        "hip": "59",
+        "length": "42",
+        "high": "35",
+        "legOpen": "18",
+        "thigh": "33"
+      },
+      {
+        "size": "58",
+        "waist": "58",
+        "hip": "61",
+        "length": "42",
+        "high": "36",
+        "legOpen": "18",
+        "thigh": "35"
+      },
+      {
+        "size": "60",
+        "waist": "60",
+        "hip": "63",
+        "length": "42.5",
+        "high": "37",
+        "legOpen": "18.5",
+        "thigh": "36"
+      },
+      {
+        "size": "62",
+        "waist": "62",
+        "hip": "65",
+        "length": "43",
+        "high": "37.5",
+        "legOpen": "19",
+        "thigh": "37"
+      },
+      {
+        "size": "64",
+        "waist": "64",
+        "hip": "67",
+        "length": "43",
+        "high": "38",
+        "legOpen": "19.5",
+        "thigh": "38"
+      },
+      {
+        "size": "66",
+        "waist": "66",
+        "hip": "69",
+        "length": "43.5",
+        "high": "38.5",
+        "legOpen": "20",
+        "thigh": "39"
+      }
+    ]
+  },
+  {
+    "id": "chart-cargo",
+    "garmentType": "cargo",
+    "nameEn": "Cargo & Pajamas (Useable 44–66)",
+    "nameBn": "কার্গো ও পায়জামা (৪৪–৬৬)",
+    "unit": "inches",
+    "noteEn": "All measurements in inches (±0.5\" tolerance)",
+    "noteBn": "সকল মাপ ইঞ্চিতে প্রদত্ত (±০.৫\" পর্যন্ত স্বাভাবিক পার্থক্য হতে পারে)",
+    "order": 2,
+    "columns": [
+      {
+        "key": "size",
+        "labelEn": "Size",
+        "labelBn": "সাইজ"
+      },
+      {
+        "key": "useableWaist",
+        "labelEn": "Waist (Useable)",
+        "labelBn": "কোমর (ব্যবহারযোগ্য)"
+      },
+      {
+        "key": "length",
+        "labelEn": "Length",
+        "labelBn": "লম্বা (Length)"
+      },
+      {
+        "key": "rise",
+        "labelEn": "Rise / High",
+        "labelBn": "হাই (High)"
+      },
+      {
+        "key": "thigh",
+        "labelEn": "Thigh",
+        "labelBn": "থাই (Thigh)"
+      }
+    ],
+    "rows": [
+      {
+        "size": "44",
+        "useableWaist": "44–46",
+        "length": "38",
+        "rise": "35",
+        "thigh": "31"
+      },
+      {
+        "size": "48",
+        "useableWaist": "48–50",
+        "length": "40",
+        "rise": "36",
+        "thigh": "32"
+      },
+      {
+        "size": "52",
+        "useableWaist": "52–54",
+        "length": "40",
+        "rise": "37",
+        "thigh": "33"
+      },
+      {
+        "size": "56",
+        "useableWaist": "56–58",
+        "length": "41",
+        "rise": "38",
+        "thigh": "34"
+      },
+      {
+        "size": "60",
+        "useableWaist": "60–62",
+        "length": "41",
+        "rise": "38",
+        "thigh": "35"
+      },
+      {
+        "size": "64",
+        "useableWaist": "64–66",
+        "length": "42",
+        "rise": "39",
+        "thigh": "36"
+      }
+    ]
+  },
+  {
+    "id": "chart-tshirt",
+    "garmentType": "tshirt",
+    "nameEn": "T-Shirts & Polos (3XL–14XL)",
+    "nameBn": "টি-শার্ট ও পোলো (৩XL–১৪XL)",
+    "unit": "inches",
+    "noteEn": "All measurements in inches (±0.5\" tolerance)",
+    "noteBn": "সকল মাপ ইঞ্চিতে প্রদত্ত (±০.৫\" পর্যন্ত স্বাভাবিক পার্থক্য হতে পারে)",
+    "order": 3,
+    "columns": [
+      {
+        "key": "size",
+        "labelEn": "Size",
+        "labelBn": "সাইজ"
+      },
+      {
+        "key": "chest",
+        "labelEn": "Chest",
+        "labelBn": "বুক (Chest)"
+      },
+      {
+        "key": "length",
+        "labelEn": "Length",
+        "labelBn": "লম্বা (Length)"
+      },
+      {
+        "key": "shoulder",
+        "labelEn": "Shoulder",
+        "labelBn": "শোল্ডার"
+      },
+      {
+        "key": "sleeve",
+        "labelEn": "Sleeve",
+        "labelBn": "হাতা"
+      }
+    ],
+    "rows": [
+      {
+        "size": "3XL",
+        "chest": "48",
+        "length": "31",
+        "shoulder": "20",
+        "sleeve": "9.5"
+      },
+      {
+        "size": "4XL",
+        "chest": "50",
+        "length": "31.5",
+        "shoulder": "20.5",
+        "sleeve": "9.5"
+      },
+      {
+        "size": "5XL",
+        "chest": "52",
+        "length": "32",
+        "shoulder": "21",
+        "sleeve": "10"
+      },
+      {
+        "size": "6XL",
+        "chest": "54",
+        "length": "32",
+        "shoulder": "21.5",
+        "sleeve": "10"
+      },
+      {
+        "size": "7XL",
+        "chest": "56",
+        "length": "32.5",
+        "shoulder": "22",
+        "sleeve": "10.5"
+      },
+      {
+        "size": "8XL",
+        "chest": "58",
+        "length": "32.5",
+        "shoulder": "22.5",
+        "sleeve": "10.5"
+      },
+      {
+        "size": "9XL",
+        "chest": "60",
+        "length": "33",
+        "shoulder": "23",
+        "sleeve": "11"
+      },
+      {
+        "size": "10XL",
+        "chest": "62",
+        "length": "33",
+        "shoulder": "23.5",
+        "sleeve": "11"
+      },
+      {
+        "size": "11XL",
+        "chest": "64",
+        "length": "33.5",
+        "shoulder": "24",
+        "sleeve": "11.5"
+      },
+      {
+        "size": "12XL",
+        "chest": "66",
+        "length": "34",
+        "shoulder": "24.5",
+        "sleeve": "11.5"
+      },
+      {
+        "size": "13XL",
+        "chest": "68",
+        "length": "34",
+        "shoulder": "25",
+        "sleeve": "12"
+      },
+      {
+        "size": "14XL",
+        "chest": "70",
+        "length": "34.5",
+        "shoulder": "25.5",
+        "sleeve": "12"
+      }
+    ]
+  }
+]
